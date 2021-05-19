@@ -16,3 +16,4 @@ En este diario se reflejaran las reuniones o Daily SCRUM Meetings que se han rea
 
 * 11-4-21 Terminamos de hacer el trabajo correspondiente a las dos primeras prácticas y terminamos también de diseñar la base de datos.
 
+* Para la segunda practica seguimos realizando reuniones los jueves pero al ser la mayor parte tema de código hemos estado casi todos los días trabajando juntos o separados por lo que realmente no tendría sentido escribir acerca de todos esos días ya que no ha habido nada especial en si.
